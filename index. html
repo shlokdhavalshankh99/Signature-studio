@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Signature Studio | Digital wall art</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="logo" href="#home">Signature Studio</a>
+  <nav><a href="#home">Home</a><a href="#products">Products</a><a href="#about">About</a><button id="cartBtn">Cart (<span id="count">0</span>)</button></nav>
+</header>
+<main>
+  <section id="home" class="hero">
+    <h1>Designed to Inspire. Created to Simplify.</h1>
+    <p>Printable wall art, ₹59 per design.</p>
+    <a class="btn" href="#products">Shop wall art</a>
+    <div class="wall"><img src="golden-sun.jpg" alt=""><img src="boho-coast.jpg" alt=""><img src="golden-moon.jpg" alt=""></div>
+  </section>
+  <section id="products">
+    <h2>Wall art</h2>
+    <input id="search" type="search" placeholder="Search designs" aria-label="Search designs">
+    <div id="filters"></div>
+    <div id="grid"></div>
+    <p id="empty" hidden>No designs match. Try another word or choose All.</p>
+  </section>
+  <section id="about">
+    <h2>About and contact</h2>
+    <p>Signature Studio sells digital wall art. You receive a file to print; no physical frame is shipped.</p>
+    <p>To order, send us your choice on WhatsApp. We send the file after confirming your payment.</p>
+    <p><a href="https://wa.me/918669391416">WhatsApp 8669391416</a><br><a href="mailto:shlokdhavalshankh99@gmail.com">shlokdhavalshankh99@gmail.com</a></p>
+  </section>
+</main>
+<dialog id="detail"></dialog>
+<dialog id="cart"></dialog>
+<script src="script.js"></script>
+</body>
+</html>
